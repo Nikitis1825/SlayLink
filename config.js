@@ -10,7 +10,7 @@ const config = {
 
     logo: "assets/slaylogo.jpg",
 
-    background: "assets/SlayBack2.jpg",
+    background: "assets/SlayBack2.JPG",
 
     footer: "Made with ❤️ by SlayLink",
 
